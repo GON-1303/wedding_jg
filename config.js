@@ -8,9 +8,9 @@ const WEDDING = {
   groomParents: '신동섭 · 현정선의 아들', brideParents: '정점식 · 김태연의 딸',
   // 사진 파일을 images 폴더에 넣고 경로를 입력하세요. 예: 'images/main.jpg'
   coverPhoto: 'images/main.jpg',
-  gallery: ['images/01.jpg', 'images/02.jpg', 'images/03.jpg',
-            'images/04.jpg', 'images/05.jpg', 'images/06.jpg',
-            'images/07.jpg', 'images/08.jpg', 'images/09.jpg',
+  gallery: ['images/1.jpg', 'images/2.jpg', 'images/3.jpg',
+            'images/4.jpg', 'images/5.jpg', 'images/6.jpg',
+            'images/7.jpg', 'images/8.jpg', 'images/9.jpg',
             'images/10.jpg', 'images/11.jpg', 'images/12.jpg'],
   transport: '', // 교통 및 주차 안내를 입력하세요.
   groomPhone: '', bridePhone: '',
