@@ -4,7 +4,7 @@ function playWeddingStory(done) {
   const overlay = document.createElement('section');
   overlay.className = 'story-overlay';
   overlay.setAttribute('aria-label', '두 사람의 픽셀 러브 스토리');
-  overlay.innerHTML = '<div class="story-header"><span>LOVE_PROTOCOL.EXE</span><button type="button">건너뛰기</button></div><canvas width="320" height="400" aria-hidden="true"></canvas><p class="story-caption" aria-live="polite"></p><div class="story-progress"><i></i></div>';
+  overlay.innerHTML = '<div class="story-header"><span>LOVE_PROTOCOL.EXE</span><button type="button">건너뛰기</button></div><div class="story-stage"><canvas width="320" height="400" aria-hidden="true"></canvas><div class="story-bottom"><p class="story-caption" aria-live="polite"></p><div class="story-progress"><i></i></div></div></div>';
   document.body.append(overlay);
   const canvas = overlay.querySelector('canvas'), ctx = canvas.getContext('2d');
   const caption = overlay.querySelector('.story-caption');
