@@ -121,7 +121,7 @@ function playWeddingStory(done) {
         pixel(x+2,y+2,3,2,'#ffe6eb');
       }
     }
-    const message=t<1800?'해커로 살아가는 신랑과 아이들을 가르치던 신부':t<4300?'어느날 신랑이 신부의 마음속에 침투합니다.':t<5800?'저런 ! 해킹에 성공했군요 ?!':t<9500?'신부가 사랑에 빠졌습니다.':t<12650?'결국 두사람은 부부가 되었습니다.':'축하해주시러 오실거죠?';
+    const message=t<1800?'해커로 살아가는 신랑과 아이들을 가르치던 신부':t<4300?'어느날 신랑이 신부의 마음속에 침투합니다.':t<5800?'저런 ! 해킹에 성공했군요 ?!':t<9500?'신부가 사랑에 빠졌습니다.':t<12650?'결국 두사람은 부부가 되었습니다.':'축하하러 와주실거죠?';
     if(message!==previousCaption){caption.textContent=message;previousCaption=message}
     overlay.querySelector('.story-progress i').style.width=Math.min(100,elapsed/duration*100)+'%';
     if(elapsed>=duration){finish();return} frame=requestAnimationFrame(render);
